@@ -42,10 +42,6 @@ Aggregate out-of-sample performance (2015-2026):
 
 Lower values indicate better forecasting performance.
 
-### Forecast Performance
-
-![Actual vs Forecasted Variance](results/harx_forecast.png)
-
 ### Performance Across Volatility Regimes
 
 | Regime | Model | RMSE | QLIKE |
